@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Notes for coding agents (Claude Code, Codex, Cursor and the like) working in this repo, and
+Notes for coding agents (Claude Code, Codex, Grok Build and the like) working in this repo, and
 for agents that call pool-depth as a tool.
 
 ## Calling pool-depth as a tool
